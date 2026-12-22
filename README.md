@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="PerformAI – AI əsaslı Performans İdarəetmə Sistemi" width="100%">
+# 📊 PerformAI
 
-<br>
+### AI əsaslı Performans İdarəetmə Sistemi
+
+**Strateji hədəflər → Departament hədəfləri → İşçi KPI-ları → Qiymətləndirmə → Kalibrasiya**
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-3.x-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -11,19 +13,12 @@
 ![Chart.js](https://img.shields.io/badge/Chart.js-qrafiklər-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-lokal_quraşdırma-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
-**Strateji hədəflərdən işçinin yekun balına qədər bütün performans dövrünü bir yerdə idarə edən veb sistem.**
+Strateji hədəflərdən işçinin yekun balına qədər bütün performans dövrünü bir yerdə idarə edən veb sistem.
 <br>
 Hədəflərin kaskadlanması · KPI izləmə · 180° qiymətləndirmə · Kalibrasiya · 9-Box · AI analitika
 
 `Demo versiya` · `Bütün məlumatlar sintetikdir` · `İnterfeys tam Azərbaycan dilindədir`
 
-[Məqsəd](#-layihənin-məqsədi) •
-[İmkanlar](#-əsas-imkanlar) •
-[Proses](#-performans-axını) •
-[Metodologiya](#-metodologiya) •
-[Ekranlar](#-ekran-görüntüləri) •
-[Texnologiyalar](#-texnologiyalar) •
-[Quraşdırma](#-quraşdırma)
 
 </div>
 
@@ -112,17 +107,6 @@ flowchart LR
     classDef sys fill:#E0F2FE,stroke:#0369A1,color:#0C4A6E
 ```
 
-<details>
-<summary><b>🗺️ Rollar üzrə ətraflı proses xəritəsi (HR · Rəhbər · Əməkdaş · Sistem)</b></summary>
-<br>
-<img src="docs/process-map.png" alt="Proses xəritəsi" width="100%">
-</details>
-
-<details>
-<summary><b>📖 Əsas anlayışlar sadə dillə</b></summary>
-<br>
-<img src="docs/concepts.png" alt="Əsas anlayışlar" width="100%">
-</details>
 
 ---
 
@@ -171,29 +155,6 @@ Yekun bal = KPI balı × 50%  +  Kompetensiya × 30%  +  Rəhbər balı × 10%  
 </table>
 
 > **Nümunə:** KPI 87,5 · kompetensiya 80 · rəhbər 85 · özü 80 → 87,5×0,5 + 80×0,3 + 85×0,1 + 80×0,1 = **84,2 — “Gözləntiləri aşır”**
-
----
-
-## 🖼️ Ekran görüntüləri
-
-<table>
-<tr>
-<td width="50%"><b>Dashboard və addım-addım bələdçi</b><br><img src="docs/screenshots/dashboard.png" alt="Dashboard"></td>
-<td width="50%"><b>Strateji hədəflər və kaskad xəritəsi</b><br><img src="docs/screenshots/strategy.png" alt="Kaskad"></td>
-</tr>
-<tr>
-<td><b>Departament üzrə izləmə</b><br><img src="docs/screenshots/tracking.png" alt="Departament üzrə izləmə"></td>
-<td><b>İşçi KPI-ları</b><br><img src="docs/screenshots/kpis.png" alt="KPI-lar"></td>
-</tr>
-<tr>
-<td><b>Qiymətləndirmə</b><br><img src="docs/screenshots/evaluations.png" alt="Qiymətləndirmə"></td>
-<td><b>Kalibrasiya və yekun təsdiq</b><br><img src="docs/screenshots/calibration.png" alt="Kalibrasiya"></td>
-</tr>
-<tr>
-<td><b>AI analitika mərkəzi</b><br><img src="docs/screenshots/ai_insights.png" alt="AI Insights"></td>
-<td><b>Hesabatlar (PDF / CSV)</b><br><img src="docs/screenshots/reports.png" alt="Hesabatlar"></td>
-</tr>
-</table>
 
 ---
 
@@ -277,7 +238,6 @@ PerformAI/
 ├── templates/                # Jinja2 HTML şablonları
 ├── static/                   # CSS, JS, Chart.js, şriftlər
 ├── database/                 # Excel bazası (gitə daxil edilmir)
-└── docs/                     # README şəkilləri
 ```
 
 ---
@@ -286,16 +246,10 @@ PerformAI/
 
 **Tələb:** Windows 10/11 və [Python 3.10+](https://www.python.org/downloads/) (quraşdırmada “Add python.exe to PATH” seçin).
 
-```bat
-:: 1. Layihəni yükləyin və qovluğa keçin
-git clone https://github.com/<istifadeci-adi>/PerformAI.git
-cd PerformAI
-
-:: 2. İşə salın — virtual mühit və asılılıqlar avtomatik qurulur
-run.bat
-```
-
-Brauzerdə **http://127.0.0.1:5000** açılır.
+1. Repozitoriyadakı **`PerformAI.zip`** faylını açın və **Download** (⬇) düyməsi ilə kompüterə yükləyin.
+2. ZIP-i kompüterdə istənilən qovluğa çıxarın (*Extract All*).
+3. `PerformAI` qovluğunda **`run.bat`** faylını iki dəfə klikləyin — virtual mühit və lazımi kitabxanalar avtomatik qurulur.
+4. Brauzerdə **http://127.0.0.1:5000** açılır. Excel bazası və 100 sintetik əməkdaş ilk işə salınmada avtomatik yaradılır.
 
 <details>
 <summary><b>Əl ilə quraşdırma (istənilən OS)</b></summary>
